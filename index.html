@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM Assignment 8 - Local Storage</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        background: #f1f5f9;
+        color: #1e293b;
+        min-height: 100vh;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        transition: 0.3s;
+      }
+
+      .container {
+        background: white;
+        width: 90%;
+        max-width: 450px;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        text-align: center;
+      }
+
+      h1 {
+        margin-bottom: 10px;
+      }
+
+      .subtitle {
+        color: #64748b;
+        margin-bottom: 25px;
+      }
+
+      .input-group {
+        display: flex;
+        gap: 10px;
+      }
+
+      input {
+        flex: 1;
+        min-width: 0;
+        padding: 12px;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        font-size: 15px;
+      }
+
+      button {
+        padding: 12px;
+        border: none;
+        border-radius: 6px;
+        background: #2563eb;
+        color: white;
+        cursor: pointer;
+        margin-top: 12px;
+      }
+
+      button:hover {
+        opacity: 0.85;
+      }
+
+      #savedName {
+        margin-top: 20px;
+        font-size: 18px;
+        font-weight: bold;
+      }
+
+      .remove-btn {
+        background: #dc2626;
+      }
+
+      .clear-btn {
+        background: #b91c1c;
+        width: 100%;
+      }
+
+      hr {
+        margin: 25px 0 10px;
+        border: none;
+        border-top: 1px solid #cbd5e1;
+      }
+
+      /* DARK MODE */
+
+      body.dark-mode {
+        background: #0f172a;
+        color: white;
+      }
+
+      body.dark-mode .container {
+        background: #1e293b;
+      }
+
+      body.dark-mode .subtitle {
+        color: #cbd5e1;
+      }
+
+      body.dark-mode input {
+        background: #334155;
+        color: white;
+        border-color: #475569;
+      }
+
+      body.dark-mode input::placeholder {
+        color: #cbd5e1;
+      }
+
+      body.dark-mode hr {
+        border-color: #475569;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Local Storage App</h1>
+      <p class="subtitle">Save your name and remember your preferences</p>
+
+      <!-- Name Input -->
+      <div class="input-group">
+        <input type="text" id="nameInput" placeholder="Enter your name" />
+
+        <button id="saveBtn">Save Name</button>
+      </div>
+
+      <!-- Display Saved Name -->
+      <p id="savedName">No name saved yet.</p>
+
+      <button id="removeBtn" class="remove-btn">Remove Name</button>
+
+      <hr />
+
+      <!-- Dark Mode -->
+      <button id="darkModeBtn">Toggle Dark Mode</button>
+
+      <!-- Clear All Storage -->
+      <button id="clearBtn" class="clear-btn">Clear All Data</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
